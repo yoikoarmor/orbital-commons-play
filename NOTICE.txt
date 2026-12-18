@@ -1,0 +1,20 @@
+ORBITAL COMMONS 2.0.0
+
+Powered by Stability AI
+
+This Stability AI Model is licensed under the Stability AI Community License, Copyright © Stability AI Ltd. All Rights Reserved.
+
+Music, ambient beds and sound effects were generated locally with Stable Audio 3 Medium and mastered for the game. The build distributes rendered sound only.
+Model revision d4d3579395a8ac0df4ab13b5b1d7138ce7290f81
+The associated terms are included in Licenses.
+
+nlohmann/json 3.12.0
+Copyright (c) 2013-2025 Niels Lohmann
+MIT license in Licenses/JSON-MIT.txt
+
+Zen Kaku Gothic New and Space Grotesk
+SIL Open Font License in Licenses
+Unity 6000.0.66f2 Windows Player
+Reference artwork, character portraits and title background made with GPT Image.
+The buildings and ships are original 3D models made with Blender.
+See LICENSE.md for scope and attribution.
