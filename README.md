@@ -10,9 +10,15 @@
 
 Windows 64ビット ・ 日本語 / English ・ 1人用 ・ オフライン ・ V2.1.0
 
-[はじめ方](#はじめ方)　/　[遊び方と生産手順](PLAY.md)　/　[更新内容・ZIP版](https://github.com/yoikoarmor/orbital-commons-play/releases/latest)　/　[English](#english)
+[紹介動画](#紹介動画)　/　[はじめ方](#はじめ方)　/　[遊び方と生産手順](PLAY.md)　/　[更新内容・ZIP版](https://github.com/yoikoarmor/orbital-commons-play/releases/latest)　/　[English](#english)
 
-![セレナの住宅街と農場。中央の倉庫から道路が工場と宇宙港へ続く。V2.0のゲーム画面](.github/selena.png)
+## 紹介動画
+
+| [▶ Astra6.3達でゲー厶を作る](https://youtu.be/PcQEuAFy1Vk) | 見たい場面から再生 |
+|:---|:---|
+| [![ずんだもんと遊ぶ Orbital Commons。画像を押すとYouTubeで再生します](https://i.ytimg.com/vi/PcQEuAFy1Vk/mqdefault.jpg)](https://youtu.be/PcQEuAFy1Vk) | [00:20　90秒の紹介PV](https://youtu.be/PcQEuAFy1Vk?t=20)<br>[01:50　氷の衛星で最初の街づくり](https://youtu.be/PcQEuAFy1Vk?t=110)<br>[03:56　合金を運ぶ定期航路](https://youtu.be/PcQEuAFy1Vk?t=236)<br>[04:51　宣戦布告と港の攻防](https://youtu.be/PcQEuAFy1Vk?t=291)<br>[05:45　作って遊んでみた感想](https://youtu.be/PcQEuAFy1Vk?t=345) |
+
+ずんだもんの実況で、最初の港から惑星間輸送、艦隊戦までを紹介します。動画は **V2.0** で収録した6分30秒です。配布中の **V2.1** では、住居の定員や鉱床の分布が変わり、港の移転もできるようになりました。
 
 ## はじめ方
 
@@ -24,6 +30,8 @@ Windows 64ビット ・ 日本語 / English ・ 1人用 ・ オフライン ・ 
 > **入居しない家があったら**　「人口・昇格」を開き、港からその家まで道がつながっているか、電力・水・酸素・開拓食が足りているかを確認しましょう。困ったときは **F1** でゲーム内ガイドを開けます。
 
 ## どんな街を作る？
+
+![セレナの住宅街と農場。中央の倉庫から道路が工場と宇宙港へ続く。V2.0のゲーム画面](.github/selena.png)
 
 | [![18の天体を見渡せる星系画面](.github/system.jpg)](.github/system.jpg) | [![ライバルと貿易協定を交渉する画面](.github/diplomacy.jpg)](.github/diplomacy.jpg) |
 |---|---|
@@ -71,6 +79,10 @@ Windows 64ビット ・ 日本語 / English ・ 1人用 ・ オフライン ・ 
 **Build a city around a single spaceport and connect 18 worlds.** Mine ice, produce water, grow food and decide what to ship across the system. Trade with three rival leaders or secure your supply lines with escorts and defenses.
 
 [![Download for Windows x64, EXE, about 78 MB](.github/download-en.svg)](https://github.com/yoikoarmor/orbital-commons-play/releases/latest/download/OrbitalCommons.exe)
+
+[▶ Watch the gameplay video on YouTube](https://youtu.be/PcQEuAFy1Vk) · 6 min 30 sec · Japanese narration · Recorded in 2.0
+
+[Trailer](https://youtu.be/PcQEuAFy1Vk?t=20) · [First settlement](https://youtu.be/PcQEuAFy1Vk?t=110) · [Freight routes](https://youtu.be/PcQEuAFy1Vk?t=236) · [War and port defense](https://youtu.be/PcQEuAFy1Vk?t=291) · [Reflections](https://youtu.be/PcQEuAFy1Vk?t=345)
 
 1. [Download the standalone EXE](https://github.com/yoikoarmor/orbital-commons-play/releases/latest/download/OrbitalCommons.exe) and double-click **`OrbitalCommons.exe`**. It unpacks the game on first use. A clone of this repository also contains the launcher in its root folder.
 2. Choose English from the title screen or Settings. Pick Sandbox for the economy or Creative for free construction. Use seed `41813` to start on Charon.
